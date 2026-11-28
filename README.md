@@ -1,9 +1,8 @@
 # Special thanks
 
-Special thanks to our team members:
+Special thanks to my team members:
 
 - Jiecheng
-- Zilin
 - Ruhan
 - Xian
 - Yiteng
